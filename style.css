@@ -1,0 +1,14 @@
+img{
+     width: 500px;
+     border-radius: 15px; 
+}
+
+body{
+    background-color: lightcoral;
+    margin: 0%;
+    font-family: Georgia, 'Times New Roman', Times, serif;    
+}
+
+h1{
+    background-color: azure;
+}
